@@ -1,6 +1,4 @@
-# Agile User Stories, Backlog, and Sprint Planning
-
-## User Stories Table
+# User Stories Table
 
 | Story ID  | User Story | Acceptance Criteria | Priority |
 |-----------|-----------|---------------------|----------|
